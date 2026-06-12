@@ -6,39 +6,32 @@ Atualmente desenvolvo aplicações voltadas para gestão empresarial utilizando 
 
 Meu objetivo é atuar como Desenvolvedor Backend, aprofundando conhecimentos em arquitetura de software e construção de sistemas escaláveis.
 
-## Tecnologias
+## Stack Principal (Backend)
 
-### Backend
+![Java](https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-Framework-6DB33F?logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-Security-6DB33F?logo=springsecurity&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-Authentication-000000?logo=jsonwebtokens&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-Cache-DC382D?logo=redis&logoColor=white)
 
-- Java
-- Spring Boot
-- Spring Security
-- JWT Authentication
-- Auth0
-- REST APIs
-- Redis
+## Banco de Dados
 
-### Banco de Dados
+![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-Database-F80000?logo=oracle&logoColor=white)
 
-- SQL
-- MySQL
-- PostgreSQL
-- Oracle Database
+## Cloud
 
-### Cloud e Infraestrutura
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-OCI-F80000?logo=oracle&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-Environment-FCC624?logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-Version_Control-F05032?logo=git&logoColor=white)
 
-- Oracle Cloud Infrastructure (OCI)
-- Linux
-- Docker
-- Git
+## Atualmente Estudando
 
-## Atualmente estudando
-
-- Microsserviços
-- RabbitMQ
-- Event-Driven Architecture
-- Arquiteturas Distribuídas
-- Escalabilidade de Sistemas
+![Microservices](https://img.shields.io/badge/Microservices-Learning-blue)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-Learning-FF6600?logo=rabbitmq&logoColor=white)
+![Event Driven Architecture](https://img.shields.io/badge/Event_Driven-Architecture-blueviolet)
 
 ## Projetos
 
@@ -76,7 +69,6 @@ Funcionalidades:
 - Deploy Oracle Cloud Infrastructure
 - Autenticação e autorização com Spring Security e JWT
 - Implementação de filtros de segurança
-- Uso de ThreadLocal para gerenciamento de contexto
 - Integração com Redis para otimização de performance
 - Modelagem de banco de dados relacional
 - Arquitetura em camadas
