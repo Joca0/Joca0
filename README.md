@@ -87,6 +87,3 @@ Funcionalidades:
 
 Busco oportunidades como Desenvolvedor Java Júnior, contribuindo com projetos reais enquanto continuo evoluindo em arquitetura de software, sistemas distribuídos e soluções escaláveis.
 
----
-
-João é um profissional que se empenha em aprendizado contínuo, validação prática de soluções e construção de software voltado para problemas reais.
