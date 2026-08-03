@@ -35,7 +35,7 @@ Meu objetivo é atuar como Desenvolvedor Backend, aprofundando conhecimentos em 
 
 ## Projetos
 
-### Dumply
+### Dumply (Privado, entre em contato)
 
 Ferramenta web SaaS voltada para empresas que realizam locação de caçambas e equipamentos.
 
